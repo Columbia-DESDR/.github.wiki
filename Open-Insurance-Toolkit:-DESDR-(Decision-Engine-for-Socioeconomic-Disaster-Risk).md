@@ -1,5 +1,3 @@
-# Open Insurance Toolkit: DESDR (Decision Engine for Socioeconomic Disaster Risk)
-
 ## Why this toolkit?
 The toolkit is designed to improve how farmers and vulnerable communities manage disaster risks. Traditional methods rely heavily on satellite and sensor data, which may not always accurately reflect the true impact on these communities. DESDR introduces a suite of tools to gather firsthand information on disaster risks from those directly affected, enhancing it with satellite data (CHIRPS) for a more complete understanding.
 
